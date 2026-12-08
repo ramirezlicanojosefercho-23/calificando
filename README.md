@@ -1,2 +1,3 @@
 # calificando
-reprebando
+reprobando
+
